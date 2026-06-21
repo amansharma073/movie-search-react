@@ -534,7 +534,7 @@ button {
 }
 
 .favorites-list {
-  max-height: 585px;
+  max-height: 450px;
   overflow-y: auto;
 }
 
